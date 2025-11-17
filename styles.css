@@ -1,0 +1,43 @@
+body{
+    background-color: aqua;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+header img{
+    width:100px;
+    height:auto;
+}
+
+#lank{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-left:30%;
+    margin-right:30%;
+}
+
+#lag{
+display: flex;
+flex-direction: row;
+}
+
+.symbol{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.symbol img{
+    width:250px;
+    height:auto;
+}
+
+footer{
+    text-align: center;
+}
